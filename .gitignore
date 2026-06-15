@@ -1,6 +1,3 @@
-# Claude Code / tooling config — keep out of the public repo
-.claude/
-
 # Secrets & environment
 .env
 .env.*
