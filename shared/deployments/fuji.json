@@ -1,0 +1,13 @@
+{
+  "network": "fuji",
+  "chainId": 43113,
+  "deployer": "0x0b16625046E4bB7ceBcdff9C39fBc5e6e855dD2D",
+  "deployedAt": "2026-06-15T07:26:31.258Z",
+  "contracts": {
+    "MockUSDC": "0x5137E3738f017CE36FD97F0b179F1EBcF8030350",
+    "IdentityRegistry": "0xc29d9F9b6ae3549450517d04Cb5D809526A1fdD5",
+    "ReputationRegistry": "0xfE1815EeC3352c43747d2fa8e7a4a64e70dEDeeA",
+    "ValidationRegistry": "0xEa08c85ac8A5B624625536D2dF3C0c61518A0924"
+  },
+  "explorer": "https://testnet.snowtrace.io"
+}

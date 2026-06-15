@@ -1,0 +1,30 @@
+{
+  "name": "agentic-payments-speedrun",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Autonomous agent-to-agent marketplace on Avalanche: x402 payments gated by ERC-8004 identity + reputation",
+  "type": "module",
+  "workspaces": [
+    "contracts",
+    "shared",
+    "services/*",
+    "web"
+  ],
+  "scripts": {
+    "keygen": "node scripts/keygen.mjs",
+    "contracts:test": "npm --workspace @agora/contracts run test",
+    "contracts:compile": "npm --workspace @agora/contracts run compile",
+    "deploy:fuji": "npm --workspace @agora/contracts run deploy:fuji",
+    "deploy:local": "npm --workspace @agora/contracts run deploy:local",
+    "setup": "node scripts/setup-demo.mjs",
+    "launch": "node scripts/launch.mjs",
+    "demo": "npm --workspace @agora/orchestrator run run-demo",
+    "dashboard": "npm --workspace @agora/web run dev",
+    "test:x402": "node scripts/test-x402-flow.mjs"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.7",
+    "puppeteer-core": "^25.1.0",
+    "viem": "^2.21.55"
+  }
+}

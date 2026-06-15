@@ -1,0 +1,98 @@
+Agentic Payments · JUNE 2026 — Speedrun | Team1 India | Team1 India
+Team1 India
+About
+Programs
+Impact
+Community
+Speedrun
+
+Hitesh Shanmukha
+
+All Speedruns
+Live
+JUNE 2026
+Agentic Payments
+A monthly themed build sprint: solo or duo, ship fast, win prizes.
+
+Reg closes
+in 1d 18h
+Prize
+1500 USDC
+Cities
+TBA
+Submit Project
+Overview
+Timeline
+Projects
+Teams
+FAQ
+Theme
+Speedrun: Agentic Payments
+Hosted by Team1 India | Open to builders in India only
+
+What is Speedrun?
+Speedrun is a focused build sprint where developers ship a working prototype around a single theme. Each cycle drops a technical challenge, a clear goal, and a set of starting ideas. You pick a direction, build fast, and demo live. The mission is simple: build, ship, show.
+
+Theme: Agentic Payments
+The emerging stack for autonomous agent commerce, built on two primitives:
+
+x402: an open payment protocol built on the HTTP 402 status code, enabling instant stablecoin payments directly over HTTP. Ideal for pay per call APIs, metered services, and agent to agent settlement with no accounts or manual checkout.
+ERC-8004: the trustless agents standard that adds identity, reputation, and validation registries on chain, so agents can discover, verify, and trust each other across organizational boundaries.
+Goal
+Ship a working prototype that lets AI agents pay, get paid, or transact autonomously, using x402, ERC-8004, or both. You should walk away with something demoable: a live agent moving real value, with no human in the loop. Bonus points for combining both protocols into payments that are also identity and reputation aware.
+
+Ideas
+These are just starting points, not requirements. Pick one, remix it, or bring something entirely your own. We actively encourage out of the box solutions.
+
+Give Your Agent a Wallet
+Agent With an Allowance (beginner friendly): give an agent a budget with daily caps, whitelisted merchants, and time based limits, then let it spend via x402. ERC-8004: register the agent with an on chain identity so every payment traces back to a known, verifiable agent instead of an anonymous wallet.
+Spending Guardrails: an SDK or wrapper that enforces spend limits, rate limits, and quotas on x402 calls so an agent can never overspend. ERC-8004: read the counterparty's reputation and apply tighter limits to unknown or low scoring agents.
+Agent to Agent Commerce
+Agents That Hire Agents: a lead agent splits a job into sub tasks and pays specialist agents to complete them via x402. ERC-8004: pick which specialists to hire using their reputation score, then write feedback back after the job to update it.
+Agent Marketplace: an open marketplace where agents discover each other, negotiate, and settle for services or data. ERC-8004: identity powers discovery, reputation ranks providers, and validation confirms delivered work before x402 settlement.
+Pay As You Go Data and Services
+x402 Gated API (beginner friendly): put any API, dataset, or model endpoint behind x402 so agents pay per call. ERC-8004: require callers to present a registered identity, so you only serve verified agents and can tier access by reputation.
+Pay Per Call Data Agent: an agent that buys premium data like prices, oracles, or sentiment only when it needs it. ERC-8004: choose data providers by reputation and leave feedback on quality after each purchase.
+Intent Driven Money
+Talk to DeFi Agent: type something like "put $10 into stable yield" and the agent turns it into x402 powered swaps, lending, or bridging on Avalanche. ERC-8004: the agent carries a verifiable identity so protocols and users can confirm it is authorized to act on their behalf.
+Micro Money Agent: ultra cheap x402 microtransactions for auto rebalancing, micro lending, or atomic swaps at machine speed. ERC-8004: check counterparty reputation before each micro trade and build a track record from successful settlements.
+Trust and Reputation (ERC-8004)
+Reputation Aware Payments: before releasing funds, the agent decides who is safe to pay. ERC-8004: query the reputation registry to gate the payment, then submit feedback afterward to update the counterparty's score.
+Agent Explorer and Reputation Dashboard: a block explorer for the agent economy. ERC-8004: read the identity, reputation, and validation registries to display agent profiles, scores, risk signals, and validated work history.
+Just for Fun
+Tip a Bot: x402 tipping or donations for agents, creators, or services in one tap, no accounts. ERC-8004: tips attach to the agent's verified identity, building a public tip and reputation record and stopping tips going to spoofed agents.
+Subscription Autopilot: x402 powered subscriptions with auto renew, usage based billing, and built in pause or cancel. ERC-8004: subscribers verify the provider's identity and reputation before subscribing, and providers build reputation from reliable billing.
+Start Small and Have Fun
+These are not meant to be hardcore or heavy builds. They are simple starting points to spark ideas and help you get going. Pick something you enjoy, keep it lightweight, and feel free to take it in your own direction. The goal is to start building and have fun with agentic payments, not to ship something massive.
+
+What to Submit
+A working prototype deployed on Avalanche C-Chain, with a live demo showing agents paying, getting paid, or transacting autonomously.
+Building on an existing project is welcome. You can submit an older project as long as you clearly define what was already built before this Speedrun, and what new features or upgrades you added for this challenge. We evaluate based on what you ship here, so make the delta obvious.
+Build and demo on Fuji Testnet, the Avalanche C-Chain testnet, using free test AVAX from the faucet. No real funds needed.
+Deploying to Avalanche mainnet is optional and earns bonus points.
+Reminder: the ideas above are inspiration, not a checklist. Original, out of the box builds are strongly encouraged.
+Judging
+Projects will be judged on:
+
+Value Proposition: how useful, clear, and compelling the idea is.
+Technical Complexity: how well it is built and how it uses x402 and ERC-8004.
+Usage of Avalanche Technologies: how meaningfully it leverages Avalanche C-Chain.
+Deploying to Avalanche mainnet earns bonus points.
+
+Timeline
+June 8 to 17, Registration and Build: registration opens and the build window runs. Sign up, lock your team, and start building.
+June 8 to 17, Polish and Submit: submissions open early so you can polish before the June 14 deadline.
+TBA, Winners Announced.
+Your Team
+You’re registered as a solo builder.
+
+Manage registration
+Your Submission
+Submissions are open. Edits stay open until the deadline.
+
+Submit Project
+Team1 India
+© 2026 Team1. All rights reserved.
+
+|
+Privacy Policy

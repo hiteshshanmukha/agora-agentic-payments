@@ -1,0 +1,20 @@
+{
+  "name": "@agora/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ERC-8004 registries + EIP-3009 MockUSDC for the Agora agent marketplace on Avalanche Fuji",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:fuji": "hardhat run scripts/deploy.ts --network fuji",
+    "deploy:local": "hardhat run scripts/deploy.ts --network hardhat",
+    "verify:fuji": "hardhat run scripts/verify.ts --network fuji"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.17",
+    "typescript": "^5.7.2"
+  }
+}

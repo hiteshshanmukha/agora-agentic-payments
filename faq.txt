@@ -1,0 +1,71 @@
+Agentic Payments · JUNE 2026 — Speedrun | Team1 India | Team1 India
+Team1 India
+About
+Programs
+Impact
+Community
+Speedrun
+
+Hitesh Shanmukha
+
+All Speedruns
+Live
+JUNE 2026
+Agentic Payments
+A monthly themed build sprint: solo or duo, ship fast, win prizes.
+
+Reg closes
+in 1d 18h
+Prize
+1500 USDC
+Cities
+TBA
+Submit Project
+Overview
+Timeline
+Projects
+Teams
+FAQ
+FAQ
+Speedrun: Agentic Payments — FAQ
+Who can participate?
+The Speedrun is open to builders based in India. Developers of all levels are welcome, from first time blockchain builders to experienced teams.
+
+Do I build solo or in a team?
+Both work. Teams are solo or duo, meaning one to two builders per project. Build alone or with one teammate.
+
+What are x402 and ERC-8004?
+x402 is an open payment protocol built on the HTTP 402 status code that lets agents settle stablecoin payments directly over HTTP, with no accounts or manual checkout. ERC-8004 is the trustless agents standard that adds on chain identity, reputation, and validation registries, so agents can discover, verify, and trust each other.
+
+Do I have to use both x402 and ERC-8004?
+No. You can build with x402, ERC-8004, or both. Combining the two into payments that are also identity and reputation aware earns bonus points.
+
+Which network do I build on?
+Build and demo on Fuji Testnet, the Avalanche C-Chain testnet, using free test AVAX from the faucet. No real funds are needed. Deploying to Avalanche mainnet is optional and earns bonus points.
+
+Do I need prior blockchain experience?
+Not at all. Several of the starting ideas are beginner friendly, and the goal is to start building and have fun rather than ship something massive. Pick something lightweight and take it in your own direction.
+
+Can I submit a project I already started?
+Yes. You can submit an existing project as long as you clearly define what was already built before this Speedrun and what new features or upgrades you added for it. Judging is based on what you ship here, so make the delta obvious.
+
+What do I need to submit?
+A working prototype deployed on Avalanche C-Chain (Fuji Testnet is fine) with a live demo, your code repository, the deployed contract details, and a short writeup explaining what it does and how it uses x402 and/or ERC-8004.
+
+How are projects judged?
+Projects are evaluated on three things: value proposition (how useful and compelling the idea is), technical complexity (how well it is built and how it uses x402 and ERC-8004), and usage of Avalanche technologies (how meaningfully it leverages Avalanche C-Chain). Mainnet deployment earns bonus points.
+
+What are the key dates?
+Registration, Build and submit: June 8 to 17
+Winners Announced: TBA
+When does registration close?
+Registration stays open through June 17, so you can join, refine your idea, and lock your team any time within the window.
+
+Do the ideas limit what I can build?
+No. The ideas are inspiration, not a checklist. Original, out of the box builds are strongly encouraged. As long as it fits the agentic payments theme and runs on Avalanche C-Chain, you are good.
+
+Team1 India
+© 2026 Team1. All rights reserved.
+
+|
+Privacy Policy

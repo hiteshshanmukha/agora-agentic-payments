@@ -1,0 +1,41 @@
+# Claude Code / tooling config — keep out of the public repo
+.claude/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+keystore.json
+demo.keys.json
+
+# Local working artifacts
+.tmp-*
+research-rawdata.md
+research-findings.md
+shared/deployments/localhost.json
+shared/deployments/hardhat.json
+
+# Node
+node_modules/
+dist/
+build/
+out/
+coverage/
+.cache/
+*.log
+npm-debug.log*
+
+# Hardhat / Solidity
+artifacts/
+cache/
+typechain/
+typechain-types/
+deployments-local/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
