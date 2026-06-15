@@ -34,9 +34,6 @@ MOCK_USDC_ADDRESS=
 IDENTITY_REGISTRY_ADDRESS=
 REPUTATION_REGISTRY_ADDRESS=
 VALIDATION_REGISTRY_ADDRESS=
-
-# Optional: Anthropic API key for the AI agents (no-human-in-the-loop reasoning)
-ANTHROPIC_API_KEY=
 `;
 
 writeFileSync(envPath, env, { flag: "wx" });

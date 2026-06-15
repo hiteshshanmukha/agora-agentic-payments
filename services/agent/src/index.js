@@ -7,7 +7,6 @@ import cors from "cors";
 import { getConfig, makePublicClient, makeWalletClient } from "@agora/shared/runtime";
 import { paymentMiddleware } from "@agora/shared/x402";
 import { analyze, SKILL } from "@agora/shared/skills";
-import { analyzeWithAI } from "./ai.js";
 import { agentById, priceAtomic } from "@agora/shared/roster";
 import { getAgentKey, loadDemoKeys } from "@agora/shared/keys";
 import { randomBytes } from "node:crypto";
@@ -88,19 +87,7 @@ app.post(
   async (req, res) => {
     const text = req.body?.text || "";
     const validator = req.body?.validator;
-
-    // Real Claude analysis when enabled; deterministic fallback otherwise (and on any error).
-    let result;
-    if (process.env.USE_AI === "true" && process.env.ANTHROPIC_API_KEY) {
-      try {
-        result = await analyzeWithAI(text, agent.tier, process.env.ANTHROPIC_API_KEY);
-      } catch (e) {
-        console.warn("AI fallback:", e.message);
-        result = analyze(text, agent.tier);
-      }
-    } else {
-      result = analyze(text, agent.tier);
-    }
+    const result = analyze(text, agent.tier);
 
     // Open an on-chain validation request so the client (validator) can attest to the work.
     let validationRequestHash = null;

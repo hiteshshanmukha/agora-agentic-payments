@@ -136,19 +136,6 @@ NETWORK=localhost npm run launch
 npm run dashboard
 ```
 
-### Optional: real Claude-powered agents
-
-By default the agents analyze documents deterministically (so the live demo never
-depends on an external API). To make them genuinely LLM-powered, set on each agent:
-
-```bash
-USE_AI=true
-ANTHROPIC_API_KEY=sk-ant-...
-```
-
-Each tier gets a different prompt, so reputation still separates the agents. Any API
-error transparently falls back to the deterministic skill.
-
 ### Tests
 
 ```bash
