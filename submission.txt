@@ -98,5 +98,5 @@ RUN IT
 
   # Fully local (no testnet funds): see README "Run fully locally".
 
-REPO: <FILL_REPO_URL>
-DEMO VIDEO: <FILL_VIDEO_URL>
+REPO: https://github.com/hiteshshanmukha/agora-agentic-payments
+DEMO VIDEO: <FILL_VIDEO_URL>  (record using DEMO.md, ~2 min)
